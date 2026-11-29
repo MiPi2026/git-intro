@@ -9,6 +9,8 @@ def sub(a,b):
 def mul(x,y):
     return x*y
 def div(a,b):
+    if b==0:
+        print("division by zero")
     return a/b
 def power(a,b):
     return a**b
